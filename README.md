@@ -1,2 +1,1 @@
-# cataloga-2
-cataloga 2
+# Catálogo Premium de Cosméticos para GitHub Pages
